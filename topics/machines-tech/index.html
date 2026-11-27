@@ -100,8 +100,34 @@ summary{min-height:44px}
 .navwrap{display:flex;align-items:center;gap:4px}
 @media (max-width:520px){nav a.home{display:none}nav a{padding:8px 6px;font-size:.9rem}.lang{padding:6px 10px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-@media (min-width:720px){.hero .grid{grid-template-columns:1.3fr 1fr}.cards{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr 1fr}nav a{padding:8px 12px;font-size:1rem}}
-@media (max-width:420px){.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}}
+@media (min-width:720px){.hero .grid{grid-template-columns:1.3fr 1fr}.cards{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr 1fr}}
+/* 2026-11-27 UX pass: responsive header, no sideways scroll, nowrap buttons */
+html,body{overflow-x:clip}
+main{overflow-wrap:break-word}main a{overflow-wrap:anywhere}
+.brand{min-width:0;flex:0 1 auto}.brand img{flex:0 0 40px}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+nav a,.lang,.btn,.chip{white-space:nowrap}
+.navwrap{min-width:0}
+.btn{gap:8px;line-height:1.2;max-width:100%}
+a.btn[href^="mailto:"]{white-space:normal;overflow-wrap:anywhere;text-align:center}
+.pill{line-height:1.45;border-radius:14px}
+footer a{padding:10px 0}
+.skip{max-width:calc(100vw - 16px)}
+@media (max-width:899px){
+ header.top .wrap{flex-wrap:wrap;row-gap:0;padding-top:6px}
+ .navwrap{display:contents}
+ .brand{order:1;flex:1 1 0;font-size:1rem}
+ .lang{order:2;flex:0 0 auto}
+ nav{order:3;flex:1 0 100%;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;justify-content:space-between;gap:0;margin:2px -6px 0;padding:0 0 4px;width:calc(100% + 12px)}
+ nav::-webkit-scrollbar{display:none}
+ nav a{flex:0 0 auto;padding:8px 10px;font-size:.95rem}
+}
+@media (max-width:599px){header.top{position:static}}
+@media (min-width:600px) and (max-width:899px){nav{justify-content:flex-start;gap:4px}}
+@media (max-width:419px){.brand span{white-space:normal;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+@media (max-width:520px){nav a.home{display:none}nav a{padding:8px 8px;font-size:.92rem}.btns .btn{flex:1 1 auto}a.btn[href^="mailto:"]{font-size:.88rem;padding-inline:14px}}
+@media (max-width:359px){.brand{font-size:.92rem}.brand img{width:36px;height:36px;flex-basis:36px}nav a{padding:8px 5px;font-size:.86rem}.lang{padding:6px 10px;font-size:.85rem}.btn{padding:10px 14px}}
+@media (min-width:900px){nav a{padding:8px 12px;font-size:1rem}}
 .ytbox .ytplay{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;aspect-ratio:16/9;margin:10px 0;border:0;border-radius:14px;background:#2b2118;color:#fff;font:inherit;font-weight:800;font-size:1.1rem;cursor:pointer}.ytbox .ytplay:hover{background:#3d2d20}.ytp{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#ff0033;font-size:1.4rem}.ytframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin:10px 0}.ytband{background:#fff;border:2px solid #ffd9b8;border-radius:16px;padding:16px 18px;margin:22px 0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Machines & Tech episodes", "url": "https://dadhowdoesitwork.com/topics/machines-tech/", "description": "Planes, batteries, phones, Wi-Fi, self-driving cars and AI, explained simply.", "isPartOf": {"@type": "WebSite", "name": "Dad, How Does It Work?", "url": "https://dadhowdoesitwork.com/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://dadhowdoesitwork.com/episodes/how-does-a-battery-make-electricity/", "name": "How Does a Battery Make Electricity?"}, {"@type": "ListItem", "position": 2, "url": "https://dadhowdoesitwork.com/episodes/how-does-google-know-what-a-red-panda-looks-like/", "name": "How Does Google Know What a Red Panda Looks Like?"}, {"@type": "ListItem", "position": 3, "url": "https://dadhowdoesitwork.com/episodes/how-does-chatgpt-sound-like-a-real-person/", "name": "How Does ChatGPT Sound Like a Real Person?"}, {"@type": "ListItem", "position": 4, "url": "https://dadhowdoesitwork.com/episodes/how-does-the-remote-talk-to-the-tv/", "name": "How Does the Remote Talk to the TV?"}, {"@type": "ListItem", "position": 5, "url": "https://dadhowdoesitwork.com/episodes/how-does-my-phone-know-exactly-where-i-am/", "name": "How Does My Phone Know Exactly Where I Am?"}, {"@type": "ListItem", "position": 6, "url": "https://dadhowdoesitwork.com/episodes/why-isnt-there-wi-fi-outside/", "name": "Why Isn't There Wi-Fi Outside?"}, {"@type": "ListItem", "position": 7, "url": "https://dadhowdoesitwork.com/episodes/where-are-all-our-games-and-videos-saved/", "name": "Where Are All Our Games and Videos Saved?"}, {"@type": "ListItem", "position": 8, "url": "https://dadhowdoesitwork.com/episodes/how-does-a-self-driving-car-drive-by-itself/", "name": "How Does a Self-Driving Car Drive by Itself?"}, {"@type": "ListItem", "position": 9, "url": "https://dadhowdoesitwork.com/episodes/what-is-electricity/", "name": "What Is Electricity?"}, {"@type": "ListItem", "position": 10, "url": "https://dadhowdoesitwork.com/episodes/how-does-youtube-know-which-ads-to-show-me/", "name": "How Does YouTube Know Which Ads to Show Me?"}, {"@type": "ListItem", "position": 11, "url": "https://dadhowdoesitwork.com/episodes/how-do-planes-fly/", "name": "How Do Planes Fly?"}]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dadhowdoesitwork.com/"}, {"@type": "ListItem", "position": 2, "name": "Episodes", "item": "https://dadhowdoesitwork.com/episodes/"}, {"@type": "ListItem", "position": 3, "name": "Machines & Tech", "item": "https://dadhowdoesitwork.com/topics/machines-tech/"}]}</script>

@@ -100,8 +100,34 @@ summary{min-height:44px}
 .navwrap{display:flex;align-items:center;gap:4px}
 @media (max-width:520px){nav a.home{display:none}nav a{padding:8px 6px;font-size:.9rem}.lang{padding:6px 10px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-@media (min-width:720px){.hero .grid{grid-template-columns:1.3fr 1fr}.cards{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr 1fr}nav a{padding:8px 12px;font-size:1rem}}
-@media (max-width:420px){.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}}
+@media (min-width:720px){.hero .grid{grid-template-columns:1.3fr 1fr}.cards{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr 1fr}}
+/* 2026-11-27 UX pass: responsive header, no sideways scroll, nowrap buttons */
+html,body{overflow-x:clip}
+main{overflow-wrap:break-word}main a{overflow-wrap:anywhere}
+.brand{min-width:0;flex:0 1 auto}.brand img{flex:0 0 40px}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+nav a,.lang,.btn,.chip{white-space:nowrap}
+.navwrap{min-width:0}
+.btn{gap:8px;line-height:1.2;max-width:100%}
+a.btn[href^="mailto:"]{white-space:normal;overflow-wrap:anywhere;text-align:center}
+.pill{line-height:1.45;border-radius:14px}
+footer a{padding:10px 0}
+.skip{max-width:calc(100vw - 16px)}
+@media (max-width:899px){
+ header.top .wrap{flex-wrap:wrap;row-gap:0;padding-top:6px}
+ .navwrap{display:contents}
+ .brand{order:1;flex:1 1 0;font-size:1rem}
+ .lang{order:2;flex:0 0 auto}
+ nav{order:3;flex:1 0 100%;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;justify-content:space-between;gap:0;margin:2px -6px 0;padding:0 0 4px;width:calc(100% + 12px)}
+ nav::-webkit-scrollbar{display:none}
+ nav a{flex:0 0 auto;padding:8px 10px;font-size:.95rem}
+}
+@media (max-width:599px){header.top{position:static}}
+@media (min-width:600px) and (max-width:899px){nav{justify-content:flex-start;gap:4px}}
+@media (max-width:419px){.brand span{white-space:normal;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+@media (max-width:520px){nav a.home{display:none}nav a{padding:8px 8px;font-size:.92rem}.btns .btn{flex:1 1 auto}a.btn[href^="mailto:"]{font-size:.88rem;padding-inline:14px}}
+@media (max-width:359px){.brand{font-size:.92rem}.brand img{width:36px;height:36px;flex-basis:36px}nav a{padding:8px 5px;font-size:.86rem}.lang{padding:6px 10px;font-size:.85rem}.btn{padding:10px 14px}}
+@media (min-width:900px){nav a{padding:8px 12px;font-size:1rem}}
 .ytbox .ytplay{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;aspect-ratio:16/9;margin:10px 0;border:0;border-radius:14px;background:#2b2118;color:#fff;font:inherit;font-weight:800;font-size:1.1rem;cursor:pointer}.ytbox .ytplay:hover{background:#3d2d20}.ytp{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#ff0033;font-size:1.4rem}.ytframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin:10px 0}.ytband{background:#fff;border:2px solid #ffd9b8;border-radius:16px;padding:16px 18px;margin:22px 0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "url": "https://dadhowdoesitwork.com/episodes/how-does-a-refrigerator-make-my-drink-cold/", "name": "How Does a Refrigerator Make My Drink Cold?", "episodeNumber": 50, "datePublished": "2026-10-15", "timeRequired": "PT6M6S", "description": "Ages 5–10 | A refrigerator moves heat from inside to the outside, which keeps your drink cold. You put a warm bottle in the refrigerator and come back to cold water. But no ice touched it. Where did the warmth go? And why can the outside of the fridge feel warm? Something inside keeps picking up heat and carrying it away. So what would happen if you left the door open to cool the kitchen? Website, all episodes and transcripts: https://dadhowdoesitwork.com/", "image": "https://dadhowdoesitwork.com/assets/art-1400.jpg", "inLanguage": "en", "isFamilyFriendly": true, "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://anchor.fm/s/10eb0cbb0/podcast/play/127052374/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F1a9eb01a-2db4-2c29-4aff-de0b62495c48.m4a", "encodingFormat": "audio/mp4", "duration": "PT6M6S"}, "partOfSeries": {"@type": "PodcastSeries", "@id": "https://dadhowdoesitwork.com/#podcast", "name": "Dad, How Does It Work?", "url": "https://dadhowdoesitwork.com/"}, "audience": {"@type": "PeopleAudience", "suggestedMinAge": 5, "suggestedMaxAge": 10}, "about": "Home & Everyday Stuff", "author": {"@type": "Person", "@id": "https://dadhowdoesitwork.com/#roey-granot", "name": "Roey Granot", "jobTitle": "Creator and producer", "url": "https://dadhowdoesitwork.com/about/"}, "abstract": "A fridge doesn't add cold; it takes heat out. A special liquid flows through pipes inside the fridge, soaks up heat from your drink and the air, and carries it to the back of the fridge, where it is released into the kitchen. That's why the back or sides of a fridge feel warm."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dadhowdoesitwork.com/"}, {"@type": "ListItem", "position": 2, "name": "Episodes", "item": "https://dadhowdoesitwork.com/episodes/"}, {"@type": "ListItem", "position": 3, "name": "How Does a Refrigerator Make My Drink Cold?", "item": "https://dadhowdoesitwork.com/episodes/how-does-a-refrigerator-make-my-drink-cold/"}]}</script>
